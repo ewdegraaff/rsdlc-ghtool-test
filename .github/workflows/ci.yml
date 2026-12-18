@@ -1,0 +1,13 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail when asked
+        run: |
+          if [ -f FAIL ]; then echo "FAIL file present: this job fails on purpose"; exit 1; fi
+          echo "all good"

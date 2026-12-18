@@ -1,0 +1,70 @@
+{
+  "outcome": "passed",
+  "failed_call": null,
+  "error": null,
+  "calls": [
+    {
+      "index": 0,
+      "id": null,
+      "tool": "tool-github",
+      "status": "passed",
+      "input": {
+        "base": "main",
+        "body_file": "pr-body.md",
+        "head": "t1",
+        "op": "pr_create",
+        "title": "ci(#t1): add the test workflow"
+      },
+      "summary": "opened PR #1 on ewdegraaff/rsdlc-ghtool-test; body from pr-body.md (116 bytes, verified)",
+      "data": "{\"body_bytes\":116,\"body_file\":\"pr-body.md\",\"body_verified\":true,\"head_sha\":\"4e8a0630c810f5a576178e21b06d239c668f31fc\",\"number\":1,\"ok\":true,\"url\":\"https://github.com/ewdegraaff/rsdlc-ghtool-test/pull/1\"}",
+      "data_path": null,
+      "truncated": false,
+      "metadata": {
+        "resource_id": "github:ewdegraaff/rsdlc-ghtool-test:pr:1",
+        "state_effect": "mutate"
+      },
+      "attachments": [],
+      "error": null
+    },
+    {
+      "index": 1,
+      "id": null,
+      "tool": "tool-github",
+      "status": "passed",
+      "input": {
+        "number": 1,
+        "op": "pr_view"
+      },
+      "summary": "PR #1 is open",
+      "data": "{\"base_ref\":\"main\",\"body\":\"## What this does\\n\\nAdds the test workflow.\\n\\nSigned-off in every commit.\\n\\n```release-note\\nNONE\\n```\\n\\n---\\n`transit/t1`\\n\",\"checks\":[{\"conclusion\":null,\"kind\":\"check_run\",\"name\":\"check\",\"status\":\"in_progress\"}],\"comments\":[],\"draft\":false,\"head_ref\":\"t1\",\"head_sha\":\"4e8a0630c810f5a576178e21b06d239c668f31fc\",\"mergeable\":null,\"mergeable_state\":\"unknown\",\"merged\":false,\"merged_at\":null,\"missing\":[],\"number\":1,\"ok\":true,\"reviews\":[],\"state\":\"open\",\"title\":\"ci(#t1): add the test workflow\",\"unverified_commits\":1,\"url\":\"https://github.com/ewdegraaff/rsdlc-ghtool-test/pull/1\"}",
+      "data_path": null,
+      "truncated": false,
+      "metadata": {
+        "resource_id": "github:ewdegraaff/rsdlc-ghtool-test:pr:1",
+        "state_effect": "read"
+      },
+      "attachments": [],
+      "error": null
+    },
+    {
+      "index": 2,
+      "id": null,
+      "tool": "tool-github",
+      "status": "passed",
+      "input": {
+        "op": "pr_list",
+        "state": "open"
+      },
+      "summary": "1 pull request(s) on ewdegraaff/rsdlc-ghtool-test",
+      "data": "{\"ok\":true,\"prs\":[{\"base_ref\":\"main\",\"head_ref\":\"t1\",\"head_sha\":\"4e8a0630c810f5a576178e21b06d239c668f31fc\",\"merged\":false,\"merged_at\":null,\"number\":1,\"state\":\"open\",\"title\":\"ci(#t1): add the test workflow\",\"url\":\"https://github.com/ewdegraaff/rsdlc-ghtool-test/pull/1\"}]}",
+      "data_path": null,
+      "truncated": false,
+      "metadata": {
+        "resource_id": "github:ewdegraaff/rsdlc-ghtool-test:pulls",
+        "state_effect": "read"
+      },
+      "attachments": [],
+      "error": null
+    }
+  ]
+}
