@@ -1,0 +1,9 @@
+name: target-echo
+on:
+  pull_request_target:
+permissions: {}
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "invented text from pull_request_target"
